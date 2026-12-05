@@ -1,0 +1,9 @@
+html [data-chat-header]::before{content:"";flex:none;width:20px;height:20px;margin-right:8px;box-sizing:border-box;border:1px solid var(--q-peng-bd);background:var(--q-peng-bg) var(--q-peng) center/12px 12px no-repeat}
+html [data-thread-item]{--st:var(--q-st-idle);--lab:""}
+html [data-thread-item]:has([data-sidebar-row][aria-current="page"]){--st:var(--q-st-work)}
+html [data-thread-item]:has(:is([aria-label*=", Working"],[aria-label*=", Connecting"])){--st:var(--q-st-work);--lab:"[忙碌中]"}
+html [data-thread-item]:has(:is([aria-label*=", Approval"],[aria-label*=", Input"],[aria-label*=", Request"],[aria-label*=", Waiting"])){--st:var(--q-st-wait);--lab:"[请回复]"}
+html [data-thread-item]:has(:is([aria-label*=", Failed"],[aria-label*=", Limited"])){--st:var(--q-st-fail);--lab:"[已掉线]"}
+html [data-thread-item]:has(:is([aria-label*=", Done"],[aria-label*=", Woke"])){--st:var(--q-st-done);--lab:"[我在线上]"}
+html [data-thread-item] [data-sidebar-row][data-testid="sidebar-row-card"]::after{content:"";position:absolute;left:39px;top:calc(50% + 11px);width:9px;height:9px;box-sizing:border-box;background:var(--st);border:1px solid var(--q-frame);border-radius:var(--q-st-round);pointer-events:none;z-index:2}
+html [data-thread-item] [data-sidebar-row]>div>div:last-child::after{content:var(--lab);margin-left:auto;font-size:13px;color:var(--st)}

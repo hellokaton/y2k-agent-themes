@@ -1,0 +1,22 @@
+name: 想要新主题
+description: 推荐一个那个年代的 QQ / 网吧画面
+labels: [theme-request]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: 主题叫什么
+      placeholder: 例如 QQ2010 石墨
+    validations:
+      required: true
+  - type: textarea
+    id: scene
+    attributes:
+      label: 它让你想起哪个画面
+    validations:
+      required: true
+  - type: textarea
+    id: refs
+    attributes:
+      label: 参考截图或素材链接
+      description: 当年的真实截图最有用。只贴链接，不要上传腾讯素材原图。

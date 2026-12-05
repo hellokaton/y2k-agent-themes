@@ -1,0 +1,593 @@
+{
+ "note": "安装时从这些公开仓库下载原图到 .cache/upstream/，本仓库不含任何素材。url 固定到 commit，逐个校验 sha256。",
+ "files": [
+  {
+   "dest": "assets-hi/hualun_qqbar_logo.png",
+   "repo": "JasonHualun/hualun-qq2007",
+   "url": "https://raw.githubusercontent.com/JasonHualun/hualun-qq2007/66aa9b6f47ec963216506ab39b35da94c36d3cd6/mods/hualun-qqbar/logo.png",
+   "sha256": "163e9148df9a1317258f1c5fbd5805b4215f108608172204378cb579746c49c1"
+  },
+  {
+   "dest": "assets-x/ChatRoomButton.png",
+   "repo": "mengkunsoft/QQ2006",
+   "url": "https://raw.githubusercontent.com/mengkunsoft/QQ2006/2dce4e47beb9b55494c492a6cf6e2c01eb77dbe3/img/ChatRoomButton.png",
+   "sha256": "8ba4da08fb6463a32207ce7dbd3a4ea5e7226be7a7c466db29619e3efcd3b3a6"
+  },
+  {
+   "dest": "assets-x/GameButton.png",
+   "repo": "mengkunsoft/QQ2006",
+   "url": "https://raw.githubusercontent.com/mengkunsoft/QQ2006/2dce4e47beb9b55494c492a6cf6e2c01eb77dbe3/img/GameButton.png",
+   "sha256": "5bd75649ce5d60537ecca11ea700d49ee6d6bfd0087da24afeaa6354b016b566"
+  },
+  {
+   "dest": "assets-x/IMSmallToolbarGroup.png",
+   "repo": "mengkunsoft/QQ2006",
+   "url": "https://raw.githubusercontent.com/mengkunsoft/QQ2006/2dce4e47beb9b55494c492a6cf6e2c01eb77dbe3/img/im/IMSmallToolbarGroup.png",
+   "sha256": "c2f1915f79aeb9c47dc0205229268276ceb17eb6fe99712f652b3f74a21261a7"
+  },
+  {
+   "dest": "assets-x/IMSmallToolbarQuick.png",
+   "repo": "mengkunsoft/QQ2006",
+   "url": "https://raw.githubusercontent.com/mengkunsoft/QQ2006/2dce4e47beb9b55494c492a6cf6e2c01eb77dbe3/img/im/IMSmallToolbarQuick.png",
+   "sha256": "60f46b78a5d3c38d36829c8b4488400c3da30d5a8e283956cc188a51f6dcf143"
+  },
+  {
+   "dest": "assets-x/MailButton.png",
+   "repo": "mengkunsoft/QQ2006",
+   "url": "https://raw.githubusercontent.com/mengkunsoft/QQ2006/2dce4e47beb9b55494c492a6cf6e2c01eb77dbe3/img/MailButton.png",
+   "sha256": "0ae97244de9a07f45d764518f504d5de54435a26446f27397f68cf9ed558e062"
+  },
+  {
+   "dest": "assets-x/QQHome.png",
+   "repo": "mengkunsoft/QQ2006",
+   "url": "https://raw.githubusercontent.com/mengkunsoft/QQ2006/2dce4e47beb9b55494c492a6cf6e2c01eb77dbe3/img/QQHome.png",
+   "sha256": "aff9b5887dfc90d7196078f8c848efa2d1fd8f10ad568cbb18219cadd3b8e5c2"
+  },
+  {
+   "dest": "assets-x/QZoneDlgBack.png",
+   "repo": "mengkunsoft/QQ2006",
+   "url": "https://raw.githubusercontent.com/mengkunsoft/QQ2006/2dce4e47beb9b55494c492a6cf6e2c01eb77dbe3/img/im/QZoneDlgBack.png",
+   "sha256": "2853cd183dcc7085676d3627c8249e1951a2276d6bc1a43c851b1e54698185b3"
+  },
+  {
+   "dest": "assets-x/QZoneDlgFavorites.png",
+   "repo": "mengkunsoft/QQ2006",
+   "url": "https://raw.githubusercontent.com/mengkunsoft/QQ2006/2dce4e47beb9b55494c492a6cf6e2c01eb77dbe3/img/im/QZoneDlgFavorites.png",
+   "sha256": "46697c99e7b5b73a8eab78a2b1b072ffa30cfbf53f44b2215709b48183daae2a"
+  },
+  {
+   "dest": "assets-x/QZoneDlgForward.png",
+   "repo": "mengkunsoft/QQ2006",
+   "url": "https://raw.githubusercontent.com/mengkunsoft/QQ2006/2dce4e47beb9b55494c492a6cf6e2c01eb77dbe3/img/im/QZoneDlgForward.png",
+   "sha256": "196308bd2708020294371932811e07981d2de551afafbd1a2a564e0a89374583"
+  },
+  {
+   "dest": "assets-x/QZoneDlgHomePage.png",
+   "repo": "mengkunsoft/QQ2006",
+   "url": "https://raw.githubusercontent.com/mengkunsoft/QQ2006/2dce4e47beb9b55494c492a6cf6e2c01eb77dbe3/img/im/QZoneDlgHomePage.png",
+   "sha256": "5d5b439846df3c884fd41d417e6ad82eb6a2c0dc450add42bf141c24550e130a"
+  },
+  {
+   "dest": "assets-x/QZoneDlgInfo.png",
+   "repo": "mengkunsoft/QQ2006",
+   "url": "https://raw.githubusercontent.com/mengkunsoft/QQ2006/2dce4e47beb9b55494c492a6cf6e2c01eb77dbe3/img/im/QZoneDlgInfo.png",
+   "sha256": "282eb83e4377579dd45218eb251f74f51b8fc77f9858baf05fb27b41eaef02dc"
+  },
+  {
+   "dest": "assets-x/QZoneDlgMyHome.png",
+   "repo": "mengkunsoft/QQ2006",
+   "url": "https://raw.githubusercontent.com/mengkunsoft/QQ2006/2dce4e47beb9b55494c492a6cf6e2c01eb77dbe3/img/im/QZoneDlgMyHome.png",
+   "sha256": "30fc7aa9a3867caa25863dfb6c898951ec0332a15a30c296291942ce08c95847"
+  },
+  {
+   "dest": "assets-x/QZoneDlgRefresh.png",
+   "repo": "mengkunsoft/QQ2006",
+   "url": "https://raw.githubusercontent.com/mengkunsoft/QQ2006/2dce4e47beb9b55494c492a6cf6e2c01eb77dbe3/img/im/QZoneDlgRefresh.png",
+   "sha256": "85318d57ffbbcec2a5be140dff82be3ee42a2da78580c0d46761abf208a49137"
+  },
+  {
+   "dest": "assets-x/Send_Love.png",
+   "repo": "mengkunsoft/QQ2006",
+   "url": "https://raw.githubusercontent.com/mengkunsoft/QQ2006/2dce4e47beb9b55494c492a6cf6e2c01eb77dbe3/img/im/Send_Love.png",
+   "sha256": "6b4c428875555a87b2738247a3ec97104f49df7b4084261d1c0837f825c6a0f3"
+  },
+  {
+   "dest": "assets-x/SessionDlgFriend.png",
+   "repo": "mengkunsoft/QQ2006",
+   "url": "https://raw.githubusercontent.com/mengkunsoft/QQ2006/2dce4e47beb9b55494c492a6cf6e2c01eb77dbe3/img/im/SessionDlgFriend.png",
+   "sha256": "55c11d7f0aa8719bd3191acea2fc92c80d06c807fc0428fb89a66d51a5b7711a"
+  },
+  {
+   "dest": "assets-x/SessionDlgMsgMode.png",
+   "repo": "mengkunsoft/QQ2006",
+   "url": "https://raw.githubusercontent.com/mengkunsoft/QQ2006/2dce4e47beb9b55494c492a6cf6e2c01eb77dbe3/img/im/SessionDlgMsgMode.png",
+   "sha256": "344440b7727edfe35c7852d8f113a5bb3ea2b2ed69e2e6e603cde9159e0c5576"
+  },
+  {
+   "dest": "assets-x/groupmanage.png",
+   "repo": "mengkunsoft/QQ2006",
+   "url": "https://raw.githubusercontent.com/mengkunsoft/QQ2006/2dce4e47beb9b55494c492a6cf6e2c01eb77dbe3/img/im/groupmanage.png",
+   "sha256": "2634368a94ea862fc28ef6454cb725c9828fc3348439fefa76855c3cbc4c7faf"
+  },
+  {
+   "dest": "assets-x/icon.png",
+   "repo": "mengkunsoft/QQ2006",
+   "url": "https://raw.githubusercontent.com/mengkunsoft/QQ2006/2dce4e47beb9b55494c492a6cf6e2c01eb77dbe3/img/im/icon.png",
+   "sha256": "896ee81308cf499328283762dcac3afc9144588dffca9e0fd62c081c348e272e"
+  },
+  {
+   "dest": "assets/img_MsgManagerButton.png",
+   "repo": "mengkunsoft/QQ2006",
+   "url": "https://raw.githubusercontent.com/mengkunsoft/QQ2006/2dce4e47beb9b55494c492a6cf6e2c01eb77dbe3/img/MsgManagerButton.png",
+   "sha256": "fedfd85438cc96e60beb4456cf784607a55960ebf25420620bb148b3359b4798"
+  },
+  {
+   "dest": "assets/img_SearchButton.png",
+   "repo": "mengkunsoft/QQ2006",
+   "url": "https://raw.githubusercontent.com/mengkunsoft/QQ2006/2dce4e47beb9b55494c492a6cf6e2c01eb77dbe3/img/SearchButton.png",
+   "sha256": "8dd9b819bc5f0bd128b8c5730252242a8640078b70d804dc3089c5204a8c22c6"
+  },
+  {
+   "dest": "assets/img_group_close.png",
+   "repo": "mengkunsoft/QQ2006",
+   "url": "https://raw.githubusercontent.com/mengkunsoft/QQ2006/2dce4e47beb9b55494c492a6cf6e2c01eb77dbe3/img/group_close.png",
+   "sha256": "0ca7ee277c46ebac8cfee599feaf3198a4dba5f975068b80df2f7514c1a1e730"
+  },
+  {
+   "dest": "assets/img_group_open.png",
+   "repo": "mengkunsoft/QQ2006",
+   "url": "https://raw.githubusercontent.com/mengkunsoft/QQ2006/2dce4e47beb9b55494c492a6cf6e2c01eb77dbe3/img/group_open.png",
+   "sha256": "94bde4aa30414fdea6fe55e85e07cd51ed66826cffad9bb59607821bb4fc38ad"
+  },
+  {
+   "dest": "assets/img_im_IMBigToolbarSendFile.png",
+   "repo": "mengkunsoft/QQ2006",
+   "url": "https://raw.githubusercontent.com/mengkunsoft/QQ2006/2dce4e47beb9b55494c492a6cf6e2c01eb77dbe3/img/im/IMBigToolbarSendFile.png",
+   "sha256": "441d98bf4eafcb2002f34a886a0d8b890ee964011c4b5e9361f485dd94bcd372"
+  },
+  {
+   "dest": "assets/img_im_IMBorderTop.png",
+   "repo": "mengkunsoft/QQ2006",
+   "url": "https://raw.githubusercontent.com/mengkunsoft/QQ2006/2dce4e47beb9b55494c492a6cf6e2c01eb77dbe3/img/im/IMBorderTop.png",
+   "sha256": "c14fe7655e4f9eec146f948d9d7b304d2df4b6879fdb490a031b0714c1557f90"
+  },
+  {
+   "dest": "assets/img_im_IMSmallToolbarFont.png",
+   "repo": "mengkunsoft/QQ2006",
+   "url": "https://raw.githubusercontent.com/mengkunsoft/QQ2006/2dce4e47beb9b55494c492a6cf6e2c01eb77dbe3/img/im/IMSmallToolbarFont.png",
+   "sha256": "412654559181132947b5a30c2a8d576dfc2c5db0a9fe8fe792d6bb6ef13c98a9"
+  },
+  {
+   "dest": "assets/img_im_IMSmallToolbarPicture.png",
+   "repo": "mengkunsoft/QQ2006",
+   "url": "https://raw.githubusercontent.com/mengkunsoft/QQ2006/2dce4e47beb9b55494c492a6cf6e2c01eb77dbe3/img/im/IMSmallToolbarPicture.png",
+   "sha256": "24286f16d048cc09d880fefec8f3faece17b04b70e1d9d1963156a888342a142"
+  },
+  {
+   "dest": "assets/img_im_IMSmallToolbarPtt.png",
+   "repo": "mengkunsoft/QQ2006",
+   "url": "https://raw.githubusercontent.com/mengkunsoft/QQ2006/2dce4e47beb9b55494c492a6cf6e2c01eb77dbe3/img/im/IMSmallToolbarPtt.png",
+   "sha256": "9f618b586221c616dabc9574f077e7dff6fa05c0e23e49714f8bcf6941c6c01e"
+  },
+  {
+   "dest": "found/iqq/meeting.png",
+   "repo": "iqq-team/iqq",
+   "url": "https://raw.githubusercontent.com/iqq-team/iqq/e3a93b0447c661c29252eb1df6870eba2774686c/resources/icons/status/meeting.png",
+   "sha256": "f5c29f76dc3ee3515af570a3f3ff916a943867ee583c188980060bb8ddb39cc0"
+  },
+  {
+   "dest": "found/iqq/online.png",
+   "repo": "iqq-team/iqq",
+   "url": "https://raw.githubusercontent.com/iqq-team/iqq/e3a93b0447c661c29252eb1df6870eba2774686c/resources/icons/status/online.png",
+   "sha256": "daa6b544619ad2c42e6e508234dfbe5c2a22aeb78b6824baa53bf53a0c7a4e75"
+  },
+  {
+   "dest": "found/lumaqq/Images/QQMember.gif",
+   "repo": "stubma/LumaQQ",
+   "url": "https://raw.githubusercontent.com/stubma/LumaQQ/26a2be58f85c972e59d2db276334fab4836c956b/OSX/Images/QQMember.gif",
+   "sha256": "38520fe2ff5263a84b4a23d167eb1fc1d784a5e3dd2087ed4fc2634339ebcac2"
+  },
+  {
+   "dest": "found/lumaqq/Images/QQVIP.gif",
+   "repo": "stubma/LumaQQ",
+   "url": "https://raw.githubusercontent.com/stubma/LumaQQ/26a2be58f85c972e59d2db276334fab4836c956b/OSX/Images/QQVIP.gif",
+   "sha256": "19e20d8b4fa7b5fb0303b032a9c28e6659e6020f1c9b555a43d5be01ab913bb0"
+  },
+  {
+   "dest": "found/mingqq/level_moon.png",
+   "repo": "bywyu/MingQQ",
+   "url": "https://raw.githubusercontent.com/bywyu/MingQQ/2a238598d83bf68fdaafa8a00e8a8237d4b8d388/Android/MingQQ/res/drawable-nodpi/qq_profilecard_qqlevel_moon.png",
+   "sha256": "c3c06b3f1e5d670047d68228276a14b85a2c8908606ceb4b800041d3e4d9219c"
+  },
+  {
+   "dest": "found/mingqq/level_star.png",
+   "repo": "bywyu/MingQQ",
+   "url": "https://raw.githubusercontent.com/bywyu/MingQQ/2a238598d83bf68fdaafa8a00e8a8237d4b8d388/Android/MingQQ/res/drawable-nodpi/qq_profilecard_qqlevel_star.png",
+   "sha256": "0ca7e2530b0d807a19cc844361955b95806f79808c73fcd85489914a4f962c45"
+  },
+  {
+   "dest": "found/mingqq/level_sun.png",
+   "repo": "bywyu/MingQQ",
+   "url": "https://raw.githubusercontent.com/bywyu/MingQQ/2a238598d83bf68fdaafa8a00e8a8237d4b8d388/Android/MingQQ/res/drawable-nodpi/qq_profilecard_qqlevel_sun.png",
+   "sha256": "2b9249549de45dbb8ae3d9d103729d4a44eeffb133b0ba6c7e095c0498b6970c"
+  },
+  {
+   "dest": "found/qqface-bin20060407/0.gif",
+   "repo": "bin20060407/jquery.qqface",
+   "url": "https://raw.githubusercontent.com/bin20060407/jquery.qqface/5509cb5310bdaffc3819ad519b8183545c25ac30/gif/0.gif",
+   "sha256": "a13508c4a175b6d972857fc2fe1e718fab4fc0d4ba5d7f4c66aa6933dfdf0824"
+  },
+  {
+   "dest": "found/qqface-bin20060407/27.gif",
+   "repo": "bin20060407/jquery.qqface",
+   "url": "https://raw.githubusercontent.com/bin20060407/jquery.qqface/5509cb5310bdaffc3819ad519b8183545c25ac30/gif/27.gif",
+   "sha256": "efdb45b03f029787b54c52554a1d03e7efb0625bdea73be1c1ee1c705201a85c"
+  },
+  {
+   "dest": "found/qqface-bin20060407/32.gif",
+   "repo": "bin20060407/jquery.qqface",
+   "url": "https://raw.githubusercontent.com/bin20060407/jquery.qqface/5509cb5310bdaffc3819ad519b8183545c25ac30/gif/32.gif",
+   "sha256": "b5f4843a8a3a05a3278b81571f8c12de5f430fae882213b490d6a982cc54028b"
+  },
+  {
+   "dest": "found/qqface-bin20060407/38.gif",
+   "repo": "bin20060407/jquery.qqface",
+   "url": "https://raw.githubusercontent.com/bin20060407/jquery.qqface/5509cb5310bdaffc3819ad519b8183545c25ac30/gif/38.gif",
+   "sha256": "2a4d1eea6e53d7530bb942522256c4c742ce69fb79bc23bc35e9ce0a7de04188"
+  },
+  {
+   "dest": "found/qqface-bin20060407/82.gif",
+   "repo": "bin20060407/jquery.qqface",
+   "url": "https://raw.githubusercontent.com/bin20060407/jquery.qqface/5509cb5310bdaffc3819ad519b8183545c25ac30/gif/82.gif",
+   "sha256": "6163d2cdeecd12dba506d046bc26d3fcff287d21b0aef3cd221a85ddf4e4ac2f"
+  },
+  {
+   "dest": "found/qqface-bin20060407/9.gif",
+   "repo": "bin20060407/jquery.qqface",
+   "url": "https://raw.githubusercontent.com/bin20060407/jquery.qqface/5509cb5310bdaffc3819ad519b8183545c25ac30/gif/9.gif",
+   "sha256": "26bac1111d927e5e4b30e185d70ad9aed39dececcb655eca2b523c1cc23702f1"
+  },
+  {
+   "dest": "found/qqpet-tray/GG_work_1.png",
+   "repo": "yibinliao/qqpet",
+   "url": "https://media.githubusercontent.com/media/yibinliao/qqpet/2cc86a83d4f7ec7be5f97cd78a9d72e6442a8bb3/resources/pet/img_res/Tray/GG/work/1.png",
+   "sha256": "3c72c530b0d5898cfb749bb7ad8dc9781cfd74756c225f874c53072bff06fff3"
+  },
+  {
+   "dest": "found/qqpet-tray/GG_normal_1.png",
+   "repo": "yibinliao/qqpet",
+   "url": "https://media.githubusercontent.com/media/yibinliao/qqpet/2cc86a83d4f7ec7be5f97cd78a9d72e6442a8bb3/resources/pet/img_res/Tray/GG/normal/1.png",
+   "sha256": "b572ca60bb9774602d87312ecafa00f5cc82584df14cd2a41ac275e00a27dcb9"
+  }
+ ],
+ "zips": [
+  {
+   "dest": "found/qqimage2008",
+   "repo": "edifierdrew/qqimage2008",
+   "url": "https://raw.githubusercontent.com/edifierdrew/qqimage2008/7b9c1d58970f6ac870e15e2e5e6fc2ccc573e06a/QQimage.zip",
+   "sha256": "74a6781317ceaaa638ea6698a09f8a22f7648481a383da82b3287568273e2798",
+   "members": {
+    "found/qqimage2008/animal_01.jpg": {
+     "name": "QQimage/动物/QQ动物 (1).jpg",
+     "sha256": "1b055aec934dfc2f64ceadeb73ce0115fefecf8cec167771a12b4812a499d173"
+    },
+    "found/qqimage2008/animal_02.jpg": {
+     "name": "QQimage/动物/QQ动物 (2).jpg",
+     "sha256": "899af430ed45cfed8367f3365f97a8a31ca0a270c51e29661d65f529b7d490f4"
+    },
+    "found/qqimage2008/animal_03.jpg": {
+     "name": "QQimage/动物/QQ动物 (3).jpg",
+     "sha256": "d4309ae9609568300b49d40d056b960681bb4471238074d840a1f82e5caaefd5"
+    },
+    "found/qqimage2008/animal_04.jpg": {
+     "name": "QQimage/动物/QQ动物 (4).jpg",
+     "sha256": "684d5ac9a52abd669e5502d0556dabe65af901f940c30b63e2c3c6d743daed09"
+    },
+    "found/qqimage2008/animal_05.jpg": {
+     "name": "QQimage/动物/QQ动物 (5).jpg",
+     "sha256": "6d0f169d518e6d3c9914018d9f82d0936ed70092b3ebc9c2fe949c8980a574b7"
+    },
+    "found/qqimage2008/animal_06.jpg": {
+     "name": "QQimage/动物/QQ动物 (6).jpg",
+     "sha256": "8182a8bfc56318d1929e77d62c0a4044ef1c7379eb56a16ba65b58b94c126e15"
+    },
+    "found/qqimage2008/animal_08.jpg": {
+     "name": "QQimage/动物/QQ动物 (8).jpg",
+     "sha256": "79c6de4624ddca918949cfa0cb8ee3d388937ec13873e72a8a5cf47c732c4d94"
+    },
+    "found/qqimage2008/animal_09.jpg": {
+     "name": "QQimage/动物/QQ动物 (9).jpg",
+     "sha256": "44d143c4b995794c26e4cfbb2713221b0d78f2b4d755b6e9f674a0a63bd4d3b7"
+    },
+    "found/qqimage2008/animal_10.jpg": {
+     "name": "QQimage/动物/QQ动物 (10).jpg",
+     "sha256": "f778b3ffd02c6d7713bfb0265de12193296d4b4958af7359584c75c32ff0b3a0"
+    },
+    "found/qqimage2008/animal_13.jpg": {
+     "name": "QQimage/动物/QQ动物 (13).jpg",
+     "sha256": "45791bc64959cbac356c24e6fa16d2cb36371c18f9a47e6953338f9c5363df56"
+    },
+    "found/qqimage2008/animal_14.jpg": {
+     "name": "QQimage/动物/QQ动物 (14).jpg",
+     "sha256": "b9b4680b8c85c6cb8971a138ebb89e2aaa546973f75079fb6e2444b350b4d177"
+    },
+    "found/qqimage2008/animal_15.jpg": {
+     "name": "QQimage/动物/QQ动物 (15).jpg",
+     "sha256": "467084aefeaa1e5f642e24f83102d494c3e1688cfcf02cd96a0c4e980864d18a"
+    },
+    "found/qqimage2008/animal_18.jpg": {
+     "name": "QQimage/动物/QQ动物 (18).jpg",
+     "sha256": "58e00769551ee2d3fd96e4c92c8571869d2e9bf78f380501cbc0002fa40e4eee"
+    },
+    "found/qqimage2008/animal_19.jpg": {
+     "name": "QQimage/动物/QQ动物 (19).jpg",
+     "sha256": "b85538e1091fdcd1e6a468ad1649f60a69710039d3c76dcaff0f224674472fd7"
+    },
+    "found/qqimage2008/animal_20.jpg": {
+     "name": "QQimage/动物/QQ动物 (20).jpg",
+     "sha256": "5c54d4b8d724553b173c84cfacccec016690cfcdf30433af7d1372db95148d2c"
+    },
+    "found/qqimage2008/animal_21.jpg": {
+     "name": "QQimage/动物/QQ动物 (21).jpg",
+     "sha256": "4fc7053dcf85fb5523bc519bc1bda88c48f2f992efe5bc069858d4bf1b7dbcbc"
+    },
+    "found/qqimage2008/animal_22.jpg": {
+     "name": "QQimage/动物/QQ动物 (22).jpg",
+     "sha256": "30d3e4f2fc44d5e333293143bb8b62670a612fe0c731504dfe2294f9bf62a2c6"
+    },
+    "found/qqimage2008/animal_24.jpg": {
+     "name": "QQimage/动物/QQ动物 (24).jpg",
+     "sha256": "cc3e97e35259523b71028dadb0a2429860f3a1352eac4f45656dacd383daf1c0"
+    },
+    "found/qqimage2008/animal_25.jpg": {
+     "name": "QQimage/动物/QQ动物 (25).jpg",
+     "sha256": "42a5514861c968f7e84a16ff212153d9f435f85717072590266dfeb708becf26"
+    },
+    "found/qqimage2008/animal_27.jpg": {
+     "name": "QQimage/动物/QQ动物 (27).jpg",
+     "sha256": "f00f7b25da3adb8aac61f0aa34fa20683c6c367fb161cef724496d606938f13d"
+    },
+    "found/qqimage2008/animal_28.jpg": {
+     "name": "QQimage/动物/QQ动物 (28).jpg",
+     "sha256": "ffbc7137be85028c1935cfec5da2875bd0881159ab7b943c39814aaabc088faa"
+    },
+    "found/qqimage2008/animal_29.jpg": {
+     "name": "QQimage/动物/QQ动物 (29).jpg",
+     "sha256": "dade0e0d7c466587a7a14d4e6ef2baa11742cb3980510fb27f5e60f1054f2756"
+    },
+    "found/qqimage2008/animal_30.jpg": {
+     "name": "QQimage/动物/QQ动物 (30).jpg",
+     "sha256": "eb3215e5c128b7ed68f699affa3a1d65adb4e26f19680b578e0696e0a35f0931"
+    },
+    "found/qqimage2008/animal_31.jpg": {
+     "name": "QQimage/动物/QQ动物 (31).jpg",
+     "sha256": "cea60bf6e0aff53a948210f88f238a654e75f15205ffabc47e3b10f5c4f57b4d"
+    },
+    "found/qqimage2008/animal_32.jpg": {
+     "name": "QQimage/动物/QQ动物 (32).jpg",
+     "sha256": "848f6df3efcc238992b205b24a102b4c12d2d8d3d8a9c9d0cf8630eb59c045e4"
+    },
+    "found/qqimage2008/animal_35.jpg": {
+     "name": "QQimage/动物/QQ动物 (35).jpg",
+     "sha256": "cd602a2a62e4b3a8a1ac04a66317cb6d9fe36315a6258d7f6dc9983360c18d1a"
+    },
+    "found/qqimage2008/animal_36.jpg": {
+     "name": "QQimage/动物/QQ动物 (36).jpg",
+     "sha256": "8265e6a7fbcd19392b4ed49e5fb6a1632ca45ac3d146f3bf8bb4a8e8540102c8"
+    },
+    "found/qqimage2008/animal_37.jpg": {
+     "name": "QQimage/动物/QQ动物 (37).jpg",
+     "sha256": "6e513ed8f51a1e4d7118131b367f471760ac5cb061f0a3c8fcb775ab77ae892a"
+    },
+    "found/qqimage2008/boy_02.jpg": {
+     "name": "QQimage/男生/QQ男 (2).jpg",
+     "sha256": "9855fec39667131cb39e402a5acba8b327f49c05cfafbf8b01a74fd5580300f0"
+    },
+    "found/qqimage2008/boy_03.jpg": {
+     "name": "QQimage/男生/QQ男 (3).jpg",
+     "sha256": "2897cd190f3ebe529044b5804454bb360821a977f4a0aaeae5f852443360c044"
+    },
+    "found/qqimage2008/boy_05.jpg": {
+     "name": "QQimage/男生/QQ男 (5).jpg",
+     "sha256": "4f9289770a5ceb68dd018e8661dbc210b37523d77c2e17fb0d566eb04c3a9c8b"
+    },
+    "found/qqimage2008/boy_06.jpg": {
+     "name": "QQimage/男生/QQ男 (6).jpg",
+     "sha256": "bfd922fbe0036b31ac3ae2d909137563bbc98421a30f4253fb39e1506a89f376"
+    },
+    "found/qqimage2008/boy_07.jpg": {
+     "name": "QQimage/男生/QQ男 (7).jpg",
+     "sha256": "8d67582f5ab3be7bbaeac73b312be1a9128b1726509be23b6ab926b3a9db7d0b"
+    },
+    "found/qqimage2008/boy_08.jpg": {
+     "name": "QQimage/男生/QQ男 (8).jpg",
+     "sha256": "28f686aaac87fd99d77bcbbc9ee9216f3abc593b0e01c8c5a44a38ee64b0ce21"
+    },
+    "found/qqimage2008/boy_09.jpg": {
+     "name": "QQimage/男生/QQ男 (9).jpg",
+     "sha256": "cf3ce4e85f0be2d000b0c73bd8d1673eda6dfc9fa614a2cfee41225584dbada1"
+    },
+    "found/qqimage2008/boy_10.jpg": {
+     "name": "QQimage/男生/QQ男 (10).jpg",
+     "sha256": "3f97fbc14a2fc412782fd72d087b9792e8dd5b37b96ac6c2e1023a5ad92c02ff"
+    },
+    "found/qqimage2008/boy_12.jpg": {
+     "name": "QQimage/男生/QQ男 (12).jpg",
+     "sha256": "6a68eb3c7a1673559d101b8f3fd7f1ea531b9448c5ea65ae1d9849b1d82570c3"
+    },
+    "found/qqimage2008/boy_13.jpg": {
+     "name": "QQimage/男生/QQ男 (13).jpg",
+     "sha256": "adbc8dca32ffc1f55db90b866464b60991c8b165e877a9667ed7f15fc45d7a8c"
+    },
+    "found/qqimage2008/boy_14.jpg": {
+     "name": "QQimage/男生/QQ男 (14).jpg",
+     "sha256": "c139215e39c7be60298b3e69ede42f11c9169bc40290c5a401bed483a512e8a8"
+    },
+    "found/qqimage2008/boy_16.jpg": {
+     "name": "QQimage/男生/QQ男 (16).jpg",
+     "sha256": "e4fc8e114d9d9608187c5c5f8e151984f8d17c419eaf7bd6141ccb23bfe6cd67"
+    },
+    "found/qqimage2008/boy_17.jpg": {
+     "name": "QQimage/男生/QQ男 (17).jpg",
+     "sha256": "4d547c22ad1bd338ff4235c9785ed36ab12602954240e0311167af0501913949"
+    },
+    "found/qqimage2008/boy_18.jpg": {
+     "name": "QQimage/男生/QQ男 (18).jpg",
+     "sha256": "036434460d2b7846d8bf2c576347af85db298c0629c1d25c008756cbc1e8e641"
+    },
+    "found/qqimage2008/boy_19.jpg": {
+     "name": "QQimage/男生/QQ男 (19).jpg",
+     "sha256": "8b401aae1fef5d3a4281e030ec39231564c9bdf7cbf8ac8b5d9e852c426057d8"
+    },
+    "found/qqimage2008/boy_20.jpg": {
+     "name": "QQimage/男生/QQ男 (20).jpg",
+     "sha256": "8f2cde2d80f64c632e7ef89fea6910c47dd15dc2afb4f7a7e1ffe8cb8dde651e"
+    },
+    "found/qqimage2008/boy_21.jpg": {
+     "name": "QQimage/男生/QQ男 (21).jpg",
+     "sha256": "1e66285aa4e329d108fa326d6ce85a82dbf2f9a4aa6a708bf79be9065cd300bf"
+    },
+    "found/qqimage2008/boy_22.jpg": {
+     "name": "QQimage/男生/QQ男 (22).jpg",
+     "sha256": "3e42207838595d14030340415cb7f3be10e91cdd9992e67ebdc307686426172b"
+    },
+    "found/qqimage2008/boy_23.jpg": {
+     "name": "QQimage/男生/QQ男 (23).jpg",
+     "sha256": "845e010aa23cf680be9d6bb23ab7921a4af50d5d5db8a50be60cf2c71fa998c1"
+    },
+    "found/qqimage2008/boy_24.jpg": {
+     "name": "QQimage/男生/QQ男 (24).jpg",
+     "sha256": "65838deca9861f342a9bfb41cf4b9680b3196d01bc013b47514d3c06b2e7f78a"
+    },
+    "found/qqimage2008/boy_25.jpg": {
+     "name": "QQimage/男生/QQ男 (25).jpg",
+     "sha256": "431b29376f54e56aa998c1015705de4710584b5edabb079d250692fc89c5962e"
+    },
+    "found/qqimage2008/boy_26.jpg": {
+     "name": "QQimage/男生/QQ男 (26).jpg",
+     "sha256": "01b25ab2d00aa41053a922f5fd98f21564a78cf83fd22d00d0fb81ce0fc01455"
+    },
+    "found/qqimage2008/boy_29.jpg": {
+     "name": "QQimage/男生/QQ男 (29).jpg",
+     "sha256": "a6f9ae1e223ca09929edc70c7a1726f42ae8470c519f453b66e64a570a8f67c4"
+    },
+    "found/qqimage2008/girl_01.jpg": {
+     "name": "QQimage/女生/QQ女 (1).jpg",
+     "sha256": "d002f1b7a0f8e7604d86f9dd1c4169502c8886797ac8997b625aecbae3469f9f"
+    },
+    "found/qqimage2008/girl_02.jpg": {
+     "name": "QQimage/女生/QQ女 (2).jpg",
+     "sha256": "7225c5eb41ec28fac342ad2d19ff518c63176996bee085f1a3798652a0731f9b"
+    },
+    "found/qqimage2008/girl_03.jpg": {
+     "name": "QQimage/女生/QQ女 (3).jpg",
+     "sha256": "65fb68796002974d229d8635f9feafe4281cd2919c83ebe5181499ae9d01ae5d"
+    },
+    "found/qqimage2008/girl_04.jpg": {
+     "name": "QQimage/女生/QQ女 (4).jpg",
+     "sha256": "31cc989e9bfda3f048bc7e5ae49892318dcdabb0dbb8d2c8f5e5b989e43f4af7"
+    },
+    "found/qqimage2008/girl_05.jpg": {
+     "name": "QQimage/女生/QQ女 (5).jpg",
+     "sha256": "190fb631003f7d96b725b06428ce31ee1c96e7bc5ce7c1882e93091f7699d20e"
+    },
+    "found/qqimage2008/girl_06.jpg": {
+     "name": "QQimage/女生/QQ女 (6).jpg",
+     "sha256": "7596acb296f9ed118e9b4f4ae95bcefdba42eba5109b70ec870a05053400be9a"
+    },
+    "found/qqimage2008/girl_07.jpg": {
+     "name": "QQimage/女生/QQ女 (7).jpg",
+     "sha256": "4de465b08b4631558080413ca61a167787e05c6e84d68a22bda25a6b1ab4f361"
+    },
+    "found/qqimage2008/girl_08.jpg": {
+     "name": "QQimage/女生/QQ女 (8).jpg",
+     "sha256": "37628e30de869638bb45a3931bbc5efc8963550f271b01994010181e57032fa3"
+    },
+    "found/qqimage2008/girl_09.jpg": {
+     "name": "QQimage/女生/QQ女 (9).jpg",
+     "sha256": "fc14ef5465ff1ebbf48d995aa98520634ed51ca32ff7a21b2aa7f06c5c357e2e"
+    },
+    "found/qqimage2008/girl_10.jpg": {
+     "name": "QQimage/女生/QQ女 (10).jpg",
+     "sha256": "c7767d993a87fc4fd7449073922a096d7c84a14f38935aae7daa2f36f2a2bd5b"
+    },
+    "found/qqimage2008/girl_11.jpg": {
+     "name": "QQimage/女生/QQ女 (11).jpg",
+     "sha256": "f368bc711c17c37336a40642d52e7e48ee5ac8f43f40c0b24a299ccd7b46bda8"
+    },
+    "found/qqimage2008/girl_12.jpg": {
+     "name": "QQimage/女生/QQ女 (12).jpg",
+     "sha256": "a9b6362d5667e4dc21a1175e47d8b2aa0fcc5005267b7c023c5eed4f84fa444b"
+    },
+    "found/qqimage2008/girl_13.jpg": {
+     "name": "QQimage/女生/QQ女 (13).jpg",
+     "sha256": "3bbb645bdfa75a050bd7065dbbe9f5bea569c23ecf187c4a7cfb7c23f3a7bd2f"
+    },
+    "found/qqimage2008/girl_14.jpg": {
+     "name": "QQimage/女生/QQ女 (14).jpg",
+     "sha256": "ed186180d865f0c246a78d2e2702b02453ccc5a197f1326f9c219324f0c1525b"
+    },
+    "found/qqimage2008/girl_15.jpg": {
+     "name": "QQimage/女生/QQ女 (15).jpg",
+     "sha256": "5a754a47fdfea9665923254647d80c57490719e45d3ac3be595c97c8f24633c0"
+    },
+    "found/qqimage2008/girl_16.jpg": {
+     "name": "QQimage/女生/QQ女 (16).jpg",
+     "sha256": "2ffb5b5cb6282add163b333a164f20e7d822b5367afae8708c24ebc852f5d80a"
+    },
+    "found/qqimage2008/girl_17.jpg": {
+     "name": "QQimage/女生/QQ女 (17).jpg",
+     "sha256": "60b5c61362ff3cb975fbe382ffe9a152a55f393f17c20d3e030cbb22d44eff3d"
+    },
+    "found/qqimage2008/girl_18.jpg": {
+     "name": "QQimage/女生/QQ女 (18).jpg",
+     "sha256": "b9df9d2eefc24a316dbbacb3d0749dc454e2489e9d94b43d030cc94768297911"
+    },
+    "found/qqimage2008/girl_19.jpg": {
+     "name": "QQimage/女生/QQ女 (19).jpg",
+     "sha256": "0857fed8dd5a92e8adccf3d4b024d342552c76341e44586977606c6a133cdf54"
+    },
+    "found/qqimage2008/girl_20.jpg": {
+     "name": "QQimage/女生/QQ女 (20).jpg",
+     "sha256": "4e519f691025052bdaa842c0cde5d391d43491ac304e8db8dcec570597582268"
+    },
+    "found/qqimage2008/girl_21.jpg": {
+     "name": "QQimage/女生/QQ女 (21).jpg",
+     "sha256": "bbbd0d7ea59b8aef372a170c3f48bd046259a52246895aa7e8717a6fcf8d2eba"
+    },
+    "found/qqimage2008/girl_22.jpg": {
+     "name": "QQimage/女生/QQ女 (22).jpg",
+     "sha256": "4493fb352ebc5e86e320a9c040ae51ae3c3bd5c9ab995765a54bdee552556584"
+    },
+    "found/qqimage2008/girl_23.jpg": {
+     "name": "QQimage/女生/QQ女 (23).jpg",
+     "sha256": "15bab5d20174b6fce8b5e6765e64cc8444df50d1aac52ff02c6b5b71e67be36f"
+    },
+    "found/qqimage2008/girl_24.jpg": {
+     "name": "QQimage/女生/QQ女 (24).jpg",
+     "sha256": "78c48b57eb047f681817e93cbd5eebd0b84ad62a19cfc6c59707f9f4a63e514a"
+    },
+    "found/qqimage2008/girl_25.jpg": {
+     "name": "QQimage/女生/QQ女 (25).jpg",
+     "sha256": "c7c681b563e39b97c7c027d78e8551140bde0a269dd687c7eee0bdc25f6e2744"
+    },
+    "found/qqimage2008/girl_26.jpg": {
+     "name": "QQimage/女生/QQ女 (26).jpg",
+     "sha256": "29efaa96b85542dfc995efcb1248d92c7ac642fea6ee187e37fda6c6bc83f18f"
+    },
+    "found/qqimage2008/misc_01.jpg": {
+     "name": "QQimage/QQ01.jpg",
+     "sha256": "3dd3e384c9f34b2174e249e43f79ba79dc7ed1dc6773bf6d869df9ee392f9c63"
+    },
+    "found/qqimage2008/misc_02.jpg": {
+     "name": "QQimage/QQ02.jpg",
+     "sha256": "e1427c41e36da7e1dc82760e759a141263419af3e58a88bb11aa62efad3bd3b3"
+    },
+    "found/qqimage2008/misc_03.jpg": {
+     "name": "QQimage/QQ03.jpg",
+     "sha256": "5814949384dd94da31f6eab7e19dc2cfefa769dbf66c9d4872d8688bc8c036a9"
+    }
+   }
+  }
+ ]
+}

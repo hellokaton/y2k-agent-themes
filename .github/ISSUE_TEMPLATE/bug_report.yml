@@ -1,0 +1,31 @@
+name: 显示问题 / Bug
+description: 某个主题显示不对、安装失败
+labels: [bug]
+body:
+  - type: dropdown
+    id: theme
+    attributes:
+      label: 哪套主题
+      multiple: true
+      options: [QQ2006 经典, QQ2007 华伦, QQ2008 天空蓝, QQ空间 葬爱, 非主流 糖果, 葬爱红, 葬爱粉, QQ农场, QQ宠物, 安装过程]
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: 浅色还是深色
+      options: [浅色, 深色, 都有]
+  - type: input
+    id: version
+    attributes:
+      label: T3 Code 版本和系统
+      placeholder: 例如 0.1.14-nightly，macOS 26
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 发生了什么
+      description: 贴截图最快。安装失败请贴终端的完整输出。
+    validations:
+      required: true

@@ -1,0 +1,24 @@
+/* SPEC-7 §2：状态表情（雪碧图帧条 + steps() 动画），位置与尺寸由 emo.py 按雪碧图坐标填入 */
+[data-timeline-row-kind="working"] div div::before,[data-thread-item]::after,div[class*="draft-hero"]::before{
+  content:var(--ec,none);width:24px;height:24px;align-self:center;background:var(--theme-background-image) var(--ex) var(--ey)/@Z no-repeat!important;image-rendering:pixelated;pointer-events:none;animation:var(--an,none) var(--ed,1s) steps(var(--en,1)) infinite}
+/* 工作中：「对方正在输入...」+ 敲打 */
+[data-timeline-row-kind="working"] div div{--ec:"";--ex:@X(e_type);--ey:@Y(e_type);--en:3;--ed:.8s}
+[data-timeline-row-kind="working"] div div::after{content:"对方正在输入..."}
+[data-timeline-row-kind="working"] div div>span{order:1}
+/* 线程行：失败 = 大哭，等批准 / 等输入 = 疑问，回合结束 = 胜利一次性冒出（头像右下角，不压文字和悬停按钮）；选中行 = 会员图标压在头像右上角。
+   胜利只挂在「当前选中且正在工作」的行上：切线程时旧行失去 aria-current，不会误触发；失败 / 等人不触发 */
+[data-thread-item]{position:relative}
+[data-thread-item]::after{position:absolute;left:28px;top:calc(50% - 4px)}
+[data-thread-item]:has(>[aria-current="page"]){--ec:"";--ex:@X(e_win);--ey:@Y(e_win);--en:2}
+[data-thread-item]:has(>[aria-current="page"])::after{clip-path:var(--cp,inset(0 0 100% 0));transition:var(--tr,opacity .3s,clip-path 0s 3.2s)}
+[data-thread-item]:has(>[aria-current="page"][aria-label*=", Working"])::after{opacity:0;clip-path:inset(0);transition:none}
+[data-thread-item]:has([aria-label*=", Failed"],[aria-label*=", Limited"]){--ec:"";--ex:@X(e_cry);--ey:@Y(e_cry);--en:6;--ed:.9s;--cp:none;--tr:none}
+[data-thread-item]:has([aria-label*=", Approval"],[aria-label*=", Input"],[aria-label*=", Request"],[aria-label*=", Waiting"]){--ec:"";--ex:@X(e_ask);--ey:@Y(e_ask);--en:14;--ed:2.8s;--cp:none;--tr:none}
+[data-thread-item]:has([data-testid="sidebar-row-slim"])::after{display:none}
+[data-thread-item]:has(>[data-testid="sidebar-row-card"][aria-current="page"])::before{content:"";position:absolute;left:36px;top:calc(50% - 24px);z-index:3;width:16px;height:16px;background:var(--theme-background-image) @P(sv_member)/@Z;pointer-events:none}
+/* 新会话空页：大微笑 + 欢迎语 */
+div[class*="draft-hero"]{--ec:"";--ex:@X(e_smile);--ey:@Y(e_smile);--en:4;--ed:3.1s;--ew:48px}
+div[class*="draft-hero"]::before{position:absolute;left:calc(50% - 24px);bottom:calc(100% + 36px);width:48px;height:48px}
+div[class*="draft-hero"]::after{content:"嘀嘀！新会话已建立";position:absolute;left:0;right:0;bottom:calc(100% + 10px);text-align:center;pointer-events:none}
+@keyframes qe{to{background-position:calc(var(--ex) - var(--en)*var(--ew,24px)) var(--ey)}}
+@media (prefers-reduced-motion:no-preference){:root{--an:qe}}
