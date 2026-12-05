@@ -242,3 +242,7 @@ npx skills add hellokaton/y2k-agent-themes
 欢迎提 issue / PR 反馈显示细节或点播新主题（如 QQ2010 石墨、劲舞团），开发说明见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
 代码采用 [MIT](LICENSE) 许可；MIT 仅覆盖本仓库原创代码，不覆盖安装时下载的第三方素材。
+
+## 社区 & 友链
+
+- [LINUX DO](https://linux.do) — 真诚、友善、团结、专业，共建你我引以为荣之社区。
