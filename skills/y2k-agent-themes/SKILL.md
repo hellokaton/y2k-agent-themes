@@ -39,7 +39,7 @@ description: 安装、切换、定制、更新或卸载 Y2K Agent Themes（2006�
   - **完整 QQ 皮肤（默认，推荐）**：通过本机回环 CDP（`127.0.0.1:9349`）运行时注入完整 QQ 皮肤（经典光泽标题栏、QQ 头像资料卡 + 太阳月亮星星等级 + 火星文昵称签名、安全提示/音乐条、农场/宠物底栏与顶部 9 套即时换肤面板），**绝不修改 `ChatGPT.app`、`app.asar` 或应用签名**；点击顶部面板「还原官方原版」或运行 `--target codex --restore --restart` 即 100% 恢复官方原版。首次挂载若需重启 ChatGPT.app（带回环 CDP 端口），先提醒用户再执行。
   - **轻量官方配色版（可选）**：若用户不想开本地 CDP 端口，可改用 `--target codex --theme <id> --share` 生成 `codex-theme-v1:` 分享串手动导入，或在 Codex Desktop 内用 `--json` 配合 `write_settings` 实时写入官方 6 色配色。
 - **DeepSeek Harness（`dsh` Desktop & Web）**：
-  - **官方 Cordis 完整 QQ 皮肤插件**：生成自包含插件包 `y2k-agent-themes-dsh`（内联全部 9 套皮肤与本机校验头像，零 404），通过官方插件机制注册到 `~/.dsh/profiles/desktop` 与 `~/.dsh/profiles/web`（可用 `--dsh-profile desktop|web|both` 指定）。**绝不修改 `DeepSeek Harness.app`、`app.asar` 或代码签名**，重启持久生效。
+  - **官方 Cordis 完整 QQ 皮肤插件**：生成自包含插件包注册到 `~/.dsh/profiles/desktop` 与 `~/.dsh/profiles/web`（可用 `--dsh-profile desktop|web|both` 指定；另提供纯 Node.js 独立插件仓 https://github.com/hellokaton/dsh-y2k-themes 可直接 `dsh plugin add` 安装）。**绝不修改 `DeepSeek Harness.app`、`app.asar` 或代码签名**，重启持久生效。
   - 同时接入 `ctx.theme.overrideTokens()`（原生联动 浅色/深色/跟随系统）与 `settings.general.item`（在 **设置 → 通用** 及顶部右上角换肤胶囊均可一键切 9 套、改昵称或「还原官方原版」）。
 - **Python 3.9+**：完整皮肤构建需要 Pillow（`install.sh` 会在 `~/.cache/y2k-agent-themes/venv` 独立安装）；Codex 配色版及 `--status`/`--restore`/`--uninstall` 仅用 Python 标准库。检查 `python3 --version`（Windows 用 `py --version` 或 `python --version`）；macOS 缺失时请用户运行 `xcode-select --install`。
 - **其他应用**：用户想给 Orca 装时，如实说明目前已支持 T3 Code、Codex Desktop 与 DeepSeek Harness（`dsh`），Orca 适配进度见 https://github.com/hellokaton/y2k-agent-themes/issues 。不要修改其他应用的程序文件。

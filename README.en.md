@@ -178,7 +178,7 @@ All 2x Retina live captures — **automatically adapts to your GitHub Light / Da
 </tr>
 </table>
 
-Theme names and in-app nostalgic text are intentionally in Chinese/Mars-text (`火星文`) to stay faithful to the 2006–2010 era. All selectors support both English and Chinese UIs, with contrast ≥ 4.5 and zero external network calls at runtime. **Codex Desktop (`ChatGPT.app`)** is supported via full QQ skin loopback CDP injection (plus official `codex-theme-v1:` color palettes), and **DeepSeek Harness (`dsh`)** is supported via a native Cordis plugin (`y2k-agent-themes-dsh`) covering both Desktop and Web UIs with zero `app.asar` patches.
+Theme names and in-app nostalgic text are intentionally in Chinese/Mars-text (`火星文`) to stay faithful to the 2006–2010 era. All selectors support both English and Chinese UIs, with contrast ≥ 4.5 and zero external network calls at runtime. **Codex Desktop (`ChatGPT.app`)** is supported via full QQ skin loopback CDP injection (plus official `codex-theme-v1:` color palettes), and **DeepSeek Harness (`dsh`)** is supported via a native Cordis plugin covering both macOS Desktop and Web UIs with zero `app.asar` patches (also available as a standalone DSH plugin repo at [hellokaton/dsh-y2k-themes](https://github.com/hellokaton/dsh-y2k-themes)).
 
 ---
 

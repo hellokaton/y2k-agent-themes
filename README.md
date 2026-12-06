@@ -212,7 +212,7 @@ npx skills add hellokaton/y2k-agent-themes
 |---|---|
 | [T3 Code](https://t3.codes) | ✅ 完整皮肤已支持（0.1.14 nightly 实测） |
 | Codex Desktop (`ChatGPT.app`) | ✅ 完整皮肤已支持（macOS 本机回环 CDP 零侵入注入，顶部 9 套即点即切 + 一键还原；另附官方 `codex-theme-v1` 配色版） |
-| DeepSeek Harness (`dsh`) | ✅ 完整皮肤已支持（官方 Cordis 插件 `y2k-agent-themes-dsh`，同时覆盖 Desktop 与 Web UI，零修改 `app.asar`，原生联动浅/深色 + 设置页与顶部 9 套秒切） |
+| DeepSeek Harness (`dsh`) | ✅ 完整皮肤已支持（官方 Cordis 插件，同时覆盖 macOS Desktop 与 Web UI，零修改 `app.asar`；另提供独立插件仓 [hellokaton/dsh-y2k-themes](https://github.com/hellokaton/dsh-y2k-themes) 可直接 `dsh plugin add` 安装） |
 | Orca | 🚧 配色版适配中 |
 
 ---
