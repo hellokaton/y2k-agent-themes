@@ -140,15 +140,46 @@ def _run_codex(a, out_dir):
     codex_cdp.main(cdp_argv)
 
 
+def _run_dsh(a, out_dir):
+    src_dir = os.path.join(HERE, 'src')
+    if src_dir not in sys.path:
+        sys.path.insert(0, src_dir)
+    import dsh
+
+    dsh_argv = ['--theme', a.theme, '--dsh-profile', a.dsh_profile]
+    if a.status:
+        dsh.main(dsh_argv + ['--status'])
+        return
+    if a.uninstall or a.restore:
+        dsh.main(dsh_argv + ['--uninstall'])
+        return
+
+    try:
+        import PIL  # noqa: F401
+    except ImportError:
+        sys.exit('缺少 Pillow：先运行  python3 -m pip install --user pillow  ，或用 install.sh 一键安装。')
+    nick = _resolve_nick(a) or '涐'
+    ensure_assets()
+    dsh_argv += ['--me', nick]
+    if a.appearance:
+        dsh_argv += ['--appearance', a.appearance]
+    if a.out:
+        dsh_argv += ['--out', os.path.join(out_dir, 'dsh-plugin') if a.target == 'all' else out_dir]
+    if a.build_only:
+        dsh_argv.append('--build-only')
+    dsh.main(dsh_argv)
+
+
 def main(argv=None):
-    ap = argparse.ArgumentParser(description='Y2K Agent Themes 安装器（支持 T3 Code 与 Codex Desktop）')
-    ap.add_argument('--target', default='t3', choices=('t3', 'codex', 'all'), help='目标应用：t3（默认）、codex、all')
-    ap.add_argument('--theme', default='qq2006-classic', choices=IDS, help='Codex Desktop 要应用的主题 ID（默认 qq2006-classic）')
-    ap.add_argument('--appearance', choices=('light', 'dark', 'system'), help='Codex Desktop 配色版外观模式（light/dark/system）')
+    ap = argparse.ArgumentParser(description='Y2K Agent Themes 安装器（支持 T3 Code、Codex Desktop 与 DeepSeek Harness）')
+    ap.add_argument('--target', default='t3', choices=('t3', 'codex', 'dsh', 'all'), help='目标应用：t3（默认）、codex、dsh、all')
+    ap.add_argument('--theme', default='qq2006-classic', choices=IDS, help='Codex Desktop / DSH 默认应用的主题 ID（默认 qq2006-classic）')
+    ap.add_argument('--appearance', choices=('light', 'dark', 'system'), help='Codex Desktop / DSH 外观模式（light/dark/system）')
+    ap.add_argument('--dsh-profile', default='both', help='DeepSeek Harness 目标 profile：both（默认）、desktop、web 或自定义名称')
     ap.add_argument('--port', type=int, default=9349, help='Codex Desktop 回环 CDP 端口（默认 9349）')
     ap.add_argument('--restart', action='store_true', help='Codex Desktop：重启 ChatGPT.app（安装时带回环 CDP，还原时不带 CDP）')
-    ap.add_argument('--status', action='store_true', help='Codex Desktop：只读检查当前 CDP 与皮肤挂载状态')
-    ap.add_argument('--restore', action='store_true', help='Codex Desktop：移除完整皮肤并恢复官方原版界面')
+    ap.add_argument('--status', action='store_true', help='Codex Desktop / DSH：只读检查当前皮肤挂载/安装状态')
+    ap.add_argument('--restore', action='store_true', help='Codex Desktop / DSH：移除完整皮肤并恢复官方原版界面')
     ap.add_argument('--screenshot', help='Codex Desktop：注入后保存真机截图 PNG 路径')
     ap.add_argument('--palette-only', action='store_true', help='Codex Desktop：仅写入官方 config.toml 配色版，不启动 CDP 完整皮肤')
     ap.add_argument('--json', action='store_true', help='Codex Desktop 配色版：输出可直接传给 write_settings 工具的 JSON')
@@ -168,6 +199,9 @@ def main(argv=None):
     if a.target == 'codex':
         _run_codex(a, out_dir)
         return
+    if a.target == 'dsh':
+        _run_dsh(a, out_dir)
+        return
 
     if a.uninstall:
         gone = [p for i in IDS for p in (os.path.join(dest, i + '.json'), os.path.join(dest, i + '.png')) if os.path.exists(p)]
@@ -175,6 +209,7 @@ def main(argv=None):
         print('没有找到本项目的 T3 Code 主题文件。' if not gone else 'T3 Code 卸载完成。正在用的话，T3 Code 会退回默认主题。')
         if a.target == 'all':
             _run_codex(a, out_dir)
+            _run_dsh(a, out_dir)
         return
 
     try:
@@ -194,6 +229,7 @@ def main(argv=None):
         print(f'已构建到 {out_dir}')
         if a.target == 'all':
             _run_codex(a, out_dir)
+            _run_dsh(a, out_dir)
         return
 
     os.makedirs(dest, exist_ok=True)
@@ -204,6 +240,8 @@ def main(argv=None):
     if a.target == 'all':
         print()
         _run_codex(a, out_dir)
+        print()
+        _run_dsh(a, out_dir)
 
 
 if __name__ == '__main__':

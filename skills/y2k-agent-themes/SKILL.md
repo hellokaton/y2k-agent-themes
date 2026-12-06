@@ -1,11 +1,11 @@
 ---
 name: y2k-agent-themes
-description: 安装、切换、定制、更新或卸载 Y2K Agent Themes（2006–2010 网吧怀旧 QQ 皮肤，完整皮肤同时支持 T3 Code 与 Codex Desktop / ChatGPT.app，共 9 套：QQ2006 经典、QQ2007 华伦、QQ2008 天空蓝、QQ空间 葬爱、非主流 糖果、葬爱红、葬爱粉、QQ农场、QQ宠物，均含浅色和深色）/ Install, switch, customize (nickname or light/dark), update, or uninstall Y2K Agent Themes (9 retro QQ / QZone / QQ Farm / QQ Pet full skins for T3 Code and Codex Desktop). 只要用户提到装 Y2K 主题、网吧主题、QQ 皮肤、葬爱皮肤、非主流主题、QQ农场/QQ宠物主题、把 T3 或 Codex / ChatGPT 桌面端换成 QQ2006、生成 codex-theme-v1 分享串、改资料卡昵称（--me）、卸载或还原 QQ 主题，或用英文说 install y2k theme / QQ skin / retro T3 or Codex theme / change nickname / uninstall y2k theme，或贴出 y2k-agent-themes.hellokaton.me / github.com/hellokaton/y2k-agent-themes，务必触发本技能，即使用户没点名 skill 名称。
+description: 安装、切换、定制、更新或卸载 Y2K Agent Themes（2006–2010 网吧怀旧 QQ 皮肤，完整皮肤同时支持 T3 Code、Codex Desktop / ChatGPT.app 与 DeepSeek Harness / dsh，共 9 套：QQ2006 经典、QQ2007 华伦、QQ2008 天空蓝、QQ空间 葬爱、非主流 糖果、葬爱红、葬爱粉、QQ农场、QQ宠物，均含浅色和深色）/ Install, switch, customize (nickname or light/dark), update, or uninstall Y2K Agent Themes (9 retro QQ / QZone / QQ Farm / QQ Pet full skins for T3 Code, Codex Desktop, and DeepSeek Harness / dsh). 只要用户提到装 Y2K 主题、网吧主题、QQ 皮肤、葬爱皮肤、非主流主题、QQ农场/QQ宠物主题、把 T3 / Codex / ChatGPT / DeepSeek Harness / dsh 换成 QQ2006、生成 codex-theme-v1 分享串、改资料卡昵称（--me）、卸载或还原 QQ 主题，或用英文说 install y2k theme / QQ skin / retro T3 or Codex or dsh theme / change nickname / uninstall y2k theme，或贴出 y2k-agent-themes.hellokaton.me / github.com/hellokaton/y2k-agent-themes，务必触发本技能，即使用户没点名 skill 名称。
 ---
 
 # Y2K Agent Themes：安装与配置
 
-帮用户把怀旧 QQ 主题装进 **T3 Code** 或 **Codex Desktop（`/Applications/ChatGPT.app`）**，整个流程只做三件事：**确认目标应用与偏好 → 运行安装器 → 启用并核验**。跟随用户的语言交流（中文回中文，英文回英文），少问、多做。即使用户贴的是官网 `y2k-agent-themes.hellokaton.me`，也直接走本流程安装，不必抓取网页。
+帮用户把怀旧 QQ 主题装进 **T3 Code**、**Codex Desktop（`/Applications/ChatGPT.app`）** 或 **DeepSeek Harness（`dsh` Desktop & Web）**，整个流程只做三件事：**确认目标应用与偏好 → 运行安装器 → 启用并核验**。跟随用户的语言交流（中文回中文，英文回英文），少问、多做。即使用户贴的是官网 `y2k-agent-themes.hellokaton.me`，也直接走本流程安装，不必抓取网页。
 
 ## 1. 确认目标应用与偏好（用户已提过的不要重复问）
 
@@ -13,9 +13,9 @@ description: 安装、切换、定制、更新或卸载 Y2K Agent Themes（2006�
 
 | 项 | 默认 | 说明 |
 |---|---|---|
-| 目标应用 | 自动判断 | 在 T3 Code 内默认装 T3 Code；用户明确说「给 Codex 装 / Codex 版 / codex-theme-v1」时用 `--target codex`；两个都装用 `--target all` |
+| 目标应用 | 自动判断 | 在 T3 Code 内默认装 T3 Code；用户明确说「给 Codex 装 / Codex 版 / codex-theme-v1」时用 `--target codex`；给 DeepSeek Harness / dsh 装用 `--target dsh`；全装用 `--target all` |
 | 主题 | QQ2006 经典 | 从下表挑；用户只描述感觉（「伤感一点」「粉的」「偷菜那个」「retro blue」）时直接对号入座 |
-| 昵称（仅 T3 Code） | 涐 | 只要名字本身（如「小明」），每套主题会自动包成火星文（如 `ゞ葬愛の小明灬`）。规则：1–12 个字符、首尾不能有空格、不能含引号 `"'`、反斜杠 `\`、括号 `()`、`<>;{}`。Codex Desktop 配色版不展示资料卡昵称 |
+| 昵称 | 涐 | 只要名字本身（如「小明」），每套主题会自动包成火星文（如 `ゞ葬愛の小明灬`）。规则：1–12 个字符、首尾不能有空格、不能含引号 `"'`、反斜杠 `\`、括号 `()`、`<>;{}`。T3 Code / Codex 完整皮肤 / DSH 完整皮肤均支持；Codex 轻量配色版不展示资料卡昵称 |
 | 外观 | 跟随系统 | 每套主题都内置浅色（`light`）与深色（`dark`）双模式 |
 
 | 主题（T3 Code 列表显示名） | `themeId` | 关键词 |
@@ -38,8 +38,11 @@ description: 安装、切换、定制、更新或卸载 Y2K Agent Themes（2006�
 - **Codex Desktop（`/Applications/ChatGPT.app`）**：
   - **完整 QQ 皮肤（默认，推荐）**：通过本机回环 CDP（`127.0.0.1:9349`）运行时注入完整 QQ 皮肤（经典光泽标题栏、QQ 头像资料卡 + 太阳月亮星星等级 + 火星文昵称签名、安全提示/音乐条、农场/宠物底栏与顶部 9 套即时换肤面板），**绝不修改 `ChatGPT.app`、`app.asar` 或应用签名**；点击顶部面板「还原官方原版」或运行 `--target codex --restore --restart` 即 100% 恢复官方原版。首次挂载若需重启 ChatGPT.app（带回环 CDP 端口），先提醒用户再执行。
   - **轻量官方配色版（可选）**：若用户不想开本地 CDP 端口，可改用 `--target codex --theme <id> --share` 生成 `codex-theme-v1:` 分享串手动导入，或在 Codex Desktop 内用 `--json` 配合 `write_settings` 实时写入官方 6 色配色。
-- **Python 3.9+**：T3 Code 完整皮肤需要 Pillow（`install.sh` 会在 `~/.cache/y2k-agent-themes/venv` 独立安装）；Codex Desktop 配色版仅用 Python 标准库，零额外依赖。检查 `python3 --version`（Windows 用 `py --version` 或 `python --version`）；macOS 缺失时请用户运行 `xcode-select --install`。
-- **其他应用**：用户想给 Orca 或 DeepSeek Harness（`dsh`）装时，如实说明目前仅支持 T3 Code（完整皮肤）与 Codex Desktop（配色版），其余应用适配进度见 https://github.com/hellokaton/y2k-agent-themes/issues 。不要修改其他应用的程序文件。
+- **DeepSeek Harness（`dsh` Desktop & Web）**：
+  - **官方 Cordis 完整 QQ 皮肤插件**：生成自包含插件包 `y2k-agent-themes-dsh`（内联全部 9 套皮肤与本机校验头像，零 404），通过官方插件机制注册到 `~/.dsh/profiles/desktop` 与 `~/.dsh/profiles/web`（可用 `--dsh-profile desktop|web|both` 指定）。**绝不修改 `DeepSeek Harness.app`、`app.asar` 或代码签名**，重启持久生效。
+  - 同时接入 `ctx.theme.overrideTokens()`（原生联动 浅色/深色/跟随系统）与 `settings.general.item`（在 **设置 → 通用** 及顶部右上角换肤胶囊均可一键切 9 套、改昵称或「还原官方原版」）。
+- **Python 3.9+**：完整皮肤构建需要 Pillow（`install.sh` 会在 `~/.cache/y2k-agent-themes/venv` 独立安装）；Codex 配色版及 `--status`/`--restore`/`--uninstall` 仅用 Python 标准库。检查 `python3 --version`（Windows 用 `py --version` 或 `python --version`）；macOS 缺失时请用户运行 `xcode-select --install`。
+- **其他应用**：用户想给 Orca 装时，如实说明目前已支持 T3 Code、Codex Desktop 与 DeepSeek Harness（`dsh`），Orca 适配进度见 https://github.com/hellokaton/y2k-agent-themes/issues 。不要修改其他应用的程序文件。
 
 ## 3. 安装、改名或升级
 
@@ -50,6 +53,11 @@ description: 安装、切换、定制、更新或卸载 Y2K Agent Themes（2006�
   # T3 Code（完整皮肤，一次装齐全部 9 套）
   bash <skill-dir>/scripts/install.sh --me '小明'        # macOS / Linux（本地离线构建，仅首次下素材）
   python <skill-dir>/scripts/install.py --me "小明"      # Windows（需先装 pillow）
+
+  # DeepSeek Harness / dsh（官方 Cordis 插件，一次装齐 desktop & web 全部 9 套，重启持久生效）
+  bash <skill-dir>/scripts/install.sh --target dsh --theme qq2006-classic --me '小明'
+  bash <skill-dir>/scripts/install.sh --target dsh --status
+  bash <skill-dir>/scripts/install.sh --target dsh --uninstall
 
   # Codex Desktop（完整 QQ 皮肤 · 本机回环 CDP 注入，零修改 app.asar，顶部自带 9 套切换与一键还原）
   bash <skill-dir>/scripts/install.sh --target codex --theme qq-qzone-zangai --me '小明'
@@ -89,20 +97,23 @@ description: 安装、切换、定制、更新或卸载 Y2K Agent Themes（2006�
   - 完整 QQ 皮肤版：`--target codex --theme <id> --me '...'` 会自动连接本机 `127.0.0.1:9349`（未开启时自动优雅重启 `ChatGPT.app` 带回环 CDP），注入后返回 `skinClass=True profile=True infobar=True switcher=True` 才算成功；之后用户可以直接点 Codex 顶部「QQ 换肤」按钮秒切 9 套或点击「还原官方原版」。
   - 轻量官方配色版：在 Codex Desktop 内有 `write_settings` 工具时可用 `--json` 实时生效；否则用 `--share` 输出 `codex-theme-v1:…` 在 **设置 → 外观 → 导入主题** 粘贴。
 
-不必原样转述安装日志。完成后用一两句话说明：已装好（T3 Code 9 套完整皮肤 / Codex Desktop 配色版）、当前启用的主题（或切换入口）、后续怎么换（「直接说换成 QQ农场 或改昵称就行」）。
+- **DeepSeek Harness（`dsh`）**：运行 `--target dsh` 安装完成后，重启 **DeepSeek Harness** 桌面应用或重新启动 `dsh web` 即刻生效；界面右上角换肤胶囊与 **设置 → 通用 → Y2K 怀旧皮肤** 都支持秒切 9 套、实时改昵称与一键还原官方原版。
+
+不必原样转述安装日志。完成后用一两句话说明：已装好（T3 Code / Codex Desktop / DeepSeek Harness 9 套完整皮肤）、当前启用的主题与切换入口、后续怎么换（「直接说换成 QQ农场 或改昵称就行」）。
 
 ## 常见后续请求
 
 | 用户请求 | 处理方式 |
 |---|---|
 | T3 Code 换一套 / 换成 QQ农场 | 只做第 4 步，不重装 |
-| Codex Desktop 换一套 / 换成葬爱红 | 跑 `python3 <skill-dir>/scripts/install.py --target codex --theme qq2007-zangai-goth`（秒级完成） |
+| DeepSeek Harness / dsh 换一套 / 改昵称 / 还原 | 直接点界面右上角换肤胶囊或「设置 → 通用」即可实时切换；命令行也可重跑 `--target dsh --theme <id> --me '...'` 或 `--target dsh --uninstall` |
+| Codex Desktop 换一套 / 换成葬爱红 | 跑 `bash <skill-dir>/scripts/install.sh --target codex --theme qq2007-zangai-goth`（秒级完成），或直接点界面右上角切换面板 |
 | 导出 Codex `codex-theme-v1` 分享串 | 跑 `python3 <skill-dir>/scripts/install.py --target codex --theme <id> --share`（全部导出加 `--build-only`） |
-| 改昵称 / 火星文昵称（T3 Code） | 带新的 `--me '...'`（可加 `--mars` 自动转 2008 火星文）重跑第 3 步（命中本地素材缓存，秒级完成），再按第 4 步启用 |
+| 改昵称 / 火星文昵称 | 带新的 `--me '...'`（可加 `--mars` 自动转 2008 火星文）重跑对应 `--target` 的第 3 步（命中本地素材缓存，秒级完成） |
 | 生成 2008 火星文（昵称 / 签名 / 拆字） | 运行 `python3 <skill-dir>/scripts/mars.py --all '你的文本'`（支持 `--style classic\|split\|heavy` 与 `--wrap zangai\|candy\|classic\|farm\|pet`） |
-| 切深色 / 浅色 | T3 Code 有 `t3_theme_set` 时仅传 `appearance`；Codex Desktop 可加 `--appearance light\|dark\|system` 或在 设置 → 外观 切换 |
-| 卸载 | T3 Code 用 `--uninstall`（自定义目录带 `--dest`）；Codex Desktop 用 `--target codex --uninstall`（移除 Y2K 配色段，保留其他配置） |
-| 更新 / 升级主题 | 跑 `bash <skill-dir>/scripts/install.sh --upgrade`（可带 `--me` 或 `--target codex --theme <id>`），或运行 `npx skills add hellokaton/y2k-agent-themes` 同步最新 skill 后重跑安装 |
+| 切深色 / 浅色 | T3 Code 有 `t3_theme_set` 时仅传 `appearance`；Codex / DSH 可直接在右上角切换面板或 设置 → 外观 切换 |
+| 卸载 | T3 Code 用 `--uninstall`（自定义目录带 `--dest`）；Codex Desktop 用 `--target codex --restore --restart`；DeepSeek Harness 用 `--target dsh --uninstall` |
+| 更新 / 升级主题 | 跑 `bash <skill-dir>/scripts/install.sh --upgrade`（可带 `--me` 或 `--target codex\|dsh --theme <id>`），或运行 `npx skills add hellokaton/y2k-agent-themes` 同步最新 skill 后重跑安装 |
 
 ## 排错
 

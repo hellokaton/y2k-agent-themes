@@ -11,6 +11,7 @@
 ![Modes](https://img.shields.io/badge/浅色_%2F_深色-✓-2e7d1e.svg)
 [![T3 Code](https://img.shields.io/badge/T3_Code-完整皮肤-111.svg)](https://t3.codes)
 ![Codex Desktop](https://img.shields.io/badge/Codex_Desktop-完整皮肤-0f766e.svg)
+![DeepSeek Harness](https://img.shields.io/badge/DeepSeek_dsh-完整皮肤-1d4ed8.svg)
 [![Live Showcase](https://img.shields.io/badge/官网体验-y2k--agent--themes.hellokaton.me-1a6fd6.svg)](https://y2k-agent-themes.hellokaton.me)
 
 [▶ 观看 60 秒宣传片 & 官网换肤](https://y2k-agent-themes.hellokaton.me) · [一句话安装](#安装) · [9 套主题九宫格](#9-套主题全景) · [细节特写](#不只是换壁纸) · [版权说明](#版权说明) · [English](README.en.md)
@@ -211,8 +212,8 @@ npx skills add hellokaton/y2k-agent-themes
 |---|---|
 | [T3 Code](https://t3.codes) | ✅ 完整皮肤已支持（0.1.14 nightly 实测） |
 | Codex Desktop (`ChatGPT.app`) | ✅ 完整皮肤已支持（macOS 本机回环 CDP 零侵入注入，顶部 9 套即点即切 + 一键还原；另附官方 `codex-theme-v1` 配色版） |
+| DeepSeek Harness (`dsh`) | ✅ 完整皮肤已支持（官方 Cordis 插件 `y2k-agent-themes-dsh`，同时覆盖 Desktop 与 Web UI，零修改 `app.asar`，原生联动浅/深色 + 设置页与顶部 9 套秒切） |
 | Orca | 🚧 配色版适配中 |
-| DeepSeek Harness (`dsh`) | 🗓️ 完整皮肤规划中 |
 
 ---
 

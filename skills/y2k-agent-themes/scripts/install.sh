@@ -11,7 +11,7 @@ HOME_DIR="${XDG_CACHE_HOME:-$HOME/.cache}/y2k-agent-themes"
 command -v python3 >/dev/null || { echo "需要 Python 3.9+：macOS 运行 xcode-select --install，Linux 用包管理器装 python3。" >&2; exit 1; }
 
 UPGRADE=0
-CODEX_ONLY=0
+LIGHT_TARGET=0
 NO_PIL_NEEDED=0
 EXPECT_TARGET=0
 ARGS=()
@@ -21,12 +21,12 @@ for arg in "$@"; do
   else
     ARGS+=("$arg")
     if [ "$EXPECT_TARGET" -eq 1 ]; then
-      [ "$arg" = "codex" ] && CODEX_ONLY=1
+      case "$arg" in codex|dsh) LIGHT_TARGET=1 ;; esac
       EXPECT_TARGET=0
     elif [ "$arg" = "--target" ]; then
       EXPECT_TARGET=1
-    elif [ "$arg" = "--target=codex" ]; then
-      CODEX_ONLY=1
+    elif [ "$arg" = "--target=codex" ] || [ "$arg" = "--target=dsh" ]; then
+      LIGHT_TARGET=1
     fi
     case "$arg" in
       --share|--json|--palette-only|--status|--restore|--uninstall) NO_PIL_NEEDED=1 ;;
@@ -52,7 +52,7 @@ fi
 
 export Y2K_THEMES_CACHE_ROOT="${Y2K_THEMES_CACHE_ROOT:-$HOME_DIR}"
 
-if [ "$CODEX_ONLY" -eq 1 ] && [ "$NO_PIL_NEEDED" -eq 1 ]; then
+if [ "$LIGHT_TARGET" -eq 1 ] && [ "$NO_PIL_NEEDED" -eq 1 ]; then
   exec python3 "$SCRIPTS_DIR/install.py" "${ARGS[@]+"${ARGS[@]}"}"
 fi
 
