@@ -11,12 +11,26 @@ HOME_DIR="${XDG_CACHE_HOME:-$HOME/.cache}/y2k-agent-themes"
 command -v python3 >/dev/null || { echo "需要 Python 3.9+：macOS 运行 xcode-select --install，Linux 用包管理器装 python3。" >&2; exit 1; }
 
 UPGRADE=0
+CODEX_ONLY=0
+NO_PIL_NEEDED=0
+EXPECT_TARGET=0
 ARGS=()
 for arg in "$@"; do
   if [ "$arg" = "--upgrade" ]; then
     UPGRADE=1
   else
     ARGS+=("$arg")
+    if [ "$EXPECT_TARGET" -eq 1 ]; then
+      [ "$arg" = "codex" ] && CODEX_ONLY=1
+      EXPECT_TARGET=0
+    elif [ "$arg" = "--target" ]; then
+      EXPECT_TARGET=1
+    elif [ "$arg" = "--target=codex" ]; then
+      CODEX_ONLY=1
+    fi
+    case "$arg" in
+      --share|--json|--palette-only|--status|--restore|--uninstall) NO_PIL_NEEDED=1 ;;
+    esac
   fi
 done
 
@@ -36,6 +50,12 @@ else
   SCRIPTS_DIR="$SRC/skills/y2k-agent-themes/scripts"
 fi
 
+export Y2K_THEMES_CACHE_ROOT="${Y2K_THEMES_CACHE_ROOT:-$HOME_DIR}"
+
+if [ "$CODEX_ONLY" -eq 1 ] && [ "$NO_PIL_NEEDED" -eq 1 ]; then
+  exec python3 "$SCRIPTS_DIR/install.py" "${ARGS[@]+"${ARGS[@]}"}"
+fi
+
 if [ ! -x "$HOME_DIR/venv/bin/python" ]; then
   if ! python3 -m venv "$HOME_DIR/venv" 2>/dev/null; then
     echo "创建 Python 虚拟环境失败（Debian/Ubuntu 请先安装 python3-venv）。" >&2
@@ -44,5 +64,4 @@ if [ ! -x "$HOME_DIR/venv/bin/python" ]; then
 fi
 "$HOME_DIR/venv/bin/python" -c "import PIL" 2>/dev/null || "$HOME_DIR/venv/bin/python" -m pip install -q --disable-pip-version-check pillow
 
-export Y2K_THEMES_CACHE_ROOT="${Y2K_THEMES_CACHE_ROOT:-$HOME_DIR}"
 exec "$HOME_DIR/venv/bin/python" "$SCRIPTS_DIR/install.py" "${ARGS[@]+"${ARGS[@]}"}"

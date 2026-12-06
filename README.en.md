@@ -9,7 +9,8 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Themes](https://img.shields.io/badge/themes-9-ff5fa8.svg)
 ![Modes](https://img.shields.io/badge/light_%2F_dark-✓-2e7d1e.svg)
-[![T3 Code](https://img.shields.io/badge/for-T3_Code-111.svg)](https://t3.codes)
+[![T3 Code](https://img.shields.io/badge/T3_Code-Full_Skin-111.svg)](https://t3.codes)
+![Codex Desktop](https://img.shields.io/badge/Codex_Desktop-Full_Skin-0f766e.svg)
 [![Live Showcase](https://img.shields.io/badge/live_showcase-y2k--agent--themes.hellokaton.me-1a6fd6.svg)](https://y2k-agent-themes.hellokaton.me)
 
 [▶ Watch 60s Promo & Live Demo](https://y2k-agent-themes.hellokaton.me) · [Install](#install-ai-native) · [All 9 Themes](#all-9-themes) · [Live Details](#more-than-a-wallpaper) · [中文 README](README.md)
@@ -176,7 +177,7 @@ All 2x Retina live captures — **automatically adapts to your GitHub Light / Da
 </tr>
 </table>
 
-Theme names and in-app nostalgic text are intentionally in Chinese/Mars-text (`火星文`) to stay faithful to the 2006–2010 era. All selectors support both English and Chinese T3 Code UIs, with contrast ≥ 4.5 and zero external network calls at runtime.
+Theme names and in-app nostalgic text are intentionally in Chinese/Mars-text (`火星文`) to stay faithful to the 2006–2010 era. All selectors support both English and Chinese T3 Code UIs, with contrast ≥ 4.5 and zero external network calls at runtime. **Codex Desktop** is also supported via official light/dark color-palette themes (`config.toml` auto-install or `codex-theme-v1:` import strings, zero dependencies).
 
 ---
 
