@@ -145,13 +145,16 @@ html.y2k-dsh-skin [class*="_sidebarCol"] {
   box-shadow: inset -1px 0 0 rgba(255, 255, 255, .14) !important;
 }
 
-html.y2k-dsh-skin [class*="_sidebarCol"] [class*="_root"] {
+html.y2k-dsh-skin [class*="_sidebarCol"] [class*="_root"]:not([class*="_collapsed"]) {
   background: var(--q-side-bg) !important;
   padding-top: 0 !important;
 }
+html.y2k-dsh-skin [class*="_sidebarCol"] [class*="_root"][class*="_collapsed"] {
+  background: var(--q-side-bg) !important;
+}
 
-/* 侧栏顶部品牌条与右侧 header 0px 对齐，贯通成一整条 42px QQ 光泽标题栏 */
-html.y2k-dsh-skin [class*="_sidebarCol"] [class*="_logoRow"] {
+/* Web / 非 darwin：展开态侧栏 _logoRow 与右侧 header 0px 对齐，贯通 42px QQ 光泽标题栏 */
+html.y2k-dsh-skin:not([data-platform="darwin"]) [class*="_sidebarCol"] [class*="_root"]:not([class*="_collapsed"]) [class*="_logoRow"] {
   background: var(--q-title-bg) !important;
   border-bottom: 2px solid var(--q-title-border) !important;
   box-shadow: var(--q-title-hi) !important;
@@ -167,44 +170,105 @@ html.y2k-dsh-skin [class*="_sidebarCol"] [class*="_logoRow"] {
   display: flex !important;
   align-items: center !important;
 }
-html.y2k-dsh-skin [class*="_sidebarCol"] [class*="_brand"] {
+
+/* macOS Desktop（data-platform="darwin"）：_topStrip 承接红黄绿交通灯并成为 42px QQ 光泽标题栏，
+   与右侧 header 0px 齐平；其下 _logoRow 恢复简洁侧栏品牌行，绝不重叠交通灯也不出现双标题栏 */
+html.y2k-dsh-skin[data-platform="darwin"] [class*="_sidebarCol"] [class*="_root"]:not([class*="_collapsed"]) [class*="_topStrip"] {
+  background: var(--q-title-bg) !important;
+  border-bottom: 2px solid var(--q-title-border) !important;
+  box-shadow: var(--q-title-hi) !important;
+  color: var(--q-title-fg) !important;
+  box-sizing: border-box !important;
+  min-height: 42px !important;
+  height: 42px !important;
+  margin: 0 -8px 0 -8px !important;
+  padding: 0 10px 0 78px !important;
+  width: calc(100% + 16px) !important;
+  border-radius: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+}
+html.y2k-dsh-skin[data-platform="darwin"] [class*="_sidebarCol"] [class*="_root"]:not([class*="_collapsed"]) [class*="_topStrip"] button,
+html.y2k-dsh-skin[data-platform="darwin"] [class*="_sidebarCol"] [class*="_root"]:not([class*="_collapsed"]) [class*="_topStrip"] svg {
+  color: var(--q-title-fg) !important;
+}
+html.y2k-dsh-skin[data-platform="darwin"] [class*="_sidebarCol"] [class*="_root"]:not([class*="_collapsed"]) [class*="_logoRow"] {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  height: 30px !important;
+  min-height: 30px !important;
+  margin: 4px 0 0 0 !important;
+  padding: 0 2px !important;
+  width: 100% !important;
+}
+html.y2k-dsh-skin[data-platform="darwin"] [class*="_sidebarCol"] [class*="_root"]:not([class*="_collapsed"]) [class*="_brandIdentity"],
+html.y2k-dsh-skin[data-platform="darwin"] [class*="_sidebarCol"] [class*="_root"]:not([class*="_collapsed"]) [class*="_brandIdentity"] svg {
+  color: var(--q-text) !important;
+}
+
+/* 侧栏折叠态：隐藏资料卡/挂件，保持图标栏整洁对齐 */
+html.y2k-dsh-skin [data-sidebar-collapsed="true"] #y2k-dsh-profile,
+html.y2k-dsh-skin [data-sidebar-collapsed="true"] #y2k-dsh-widget,
+html.y2k-dsh-skin [class*="_collapsed"] #y2k-dsh-profile,
+html.y2k-dsh-skin [class*="_collapsed"] #y2k-dsh-widget {
+  display: none !important;
+}
+html.y2k-dsh-skin [class*="_collapsed"] [class*="_logoRow"] {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  width: auto !important;
+  margin: 0 0 10px 0 !important;
+  padding: 0 !important;
+}
+html.y2k-dsh-skin [class*="_collapsed"] [class*="_iconButton"] {
+  color: var(--q-icon) !important;
+  border-radius: var(--q-radius) !important;
+}
+html.y2k-dsh-skin [class*="_collapsed"] [class*="_iconButton"]:hover {
+  background: var(--q-row-hover-bg) !important;
+}
+/* macOS 折叠态顶部悬浮的展开按钮与新会话按钮落在光泽标题栏上，统一取 --q-title-fg */
+html.y2k-dsh-skin [data-shell-leading] button,
+html.y2k-dsh-skin [data-shell-leading] svg {
+  color: var(--q-title-fg) !important;
+}
+
+html.y2k-dsh-skin:not([data-platform="darwin"]) [class*="_sidebarCol"] [class*="_brand"] {
   margin-top: 0 !important;
   margin-bottom: 0 !important;
   color: var(--q-title-fg) !important;
 }
-html.y2k-dsh-skin [class*="_sidebarCol"] [class*="_logoRow"] > button,
-html.y2k-dsh-skin [class*="_sidebarCol"] [class*="_logoRow"] > button svg {
+html.y2k-dsh-skin:not([data-platform="darwin"]) [class*="_sidebarCol"] [class*="_root"]:not([class*="_collapsed"]) [class*="_logoRow"] > button,
+html.y2k-dsh-skin:not([data-platform="darwin"]) [class*="_sidebarCol"] [class*="_root"]:not([class*="_collapsed"]) [class*="_logoRow"] > button svg {
   color: var(--q-title-fg) !important;
 }
-/* 品牌 logo & HARNESS 徽章在任意浅/深标题栏均保持高对比度（不粗暴 invert，直接覆写局部 --dsw-* 变量） */
-html.y2k-dsh-skin [class*="_sidebarCol"] [class*="_logoRow"] {
+/* Web 标题栏上的品牌 logo & HARNESS 徽章在任意浅/深标题栏均保持高对比度 */
+html.y2k-dsh-skin:not([data-platform="darwin"]) [class*="_sidebarCol"] [class*="_root"]:not([class*="_collapsed"]) [class*="_logoRow"] {
   --dsw-alias-label-primary: var(--q-title-fg);
   --dsw-alias-label-primary-foreground: var(--q-title-fg);
 }
-html.y2k-dsh-skin[data-y2k-title-light="1"] [class*="_sidebarCol"] [class*="_logoRow"] {
+html.y2k-dsh-skin:not([data-platform="darwin"])[data-y2k-title-light="1"] [class*="_sidebarCol"] [class*="_root"]:not([class*="_collapsed"]) [class*="_logoRow"] {
   --dsw-alias-bg-base: var(--q-title-border);
   --dsw-alias-label-primary-inverted: var(--q-title-border);
   --dsw-alias-label-on-color: var(--q-title-border);
 }
-html.y2k-dsh-skin[data-y2k-title-light="0"] [class*="_sidebarCol"] [class*="_logoRow"] {
+html.y2k-dsh-skin:not([data-platform="darwin"])[data-y2k-title-light="0"] [class*="_sidebarCol"] [class*="_root"]:not([class*="_collapsed"]) [class*="_logoRow"] {
   --dsw-alias-bg-base: #ffffff;
   --dsw-alias-label-primary-inverted: #ffffff;
   --dsw-alias-label-on-color: #ffffff;
 }
-html.y2k-dsh-skin [class*="_sidebarCol"] [class*="_brandIdentity"],
-html.y2k-dsh-skin [class*="_sidebarCol"] [class*="_brandIdentity"] svg {
+html.y2k-dsh-skin:not([data-platform="darwin"]) [class*="_sidebarCol"] [class*="_root"]:not([class*="_collapsed"]) [class*="_brandIdentity"],
+html.y2k-dsh-skin:not([data-platform="darwin"]) [class*="_sidebarCol"] [class*="_root"]:not([class*="_collapsed"]) [class*="_brandIdentity"] svg {
   color: var(--q-title-fg) !important;
   filter: none !important;
 }
-/* 折叠状态下隐藏资料卡和挂件 */
-html.y2k-dsh-skin [data-sidebar-collapsed="true"] #y2k-dsh-profile,
-html.y2k-dsh-skin [data-sidebar-collapsed="true"] #y2k-dsh-widget {
-  display: none !important;
-}
 
-/* 2. 经典 QQ 个人资料卡（位于侧栏顶栏下方、新会话按钮上方） */
+/* 2. 经典 QQ 个人资料卡（与新会话按钮、工作区分组条严格 0px 左右齐平） */
 #y2k-dsh-profile {
-  margin: 8px 10px 6px !important;
+  margin: 6px 0 6px 0 !important;
   padding: 8px 9px !important;
   border-radius: var(--q-radius) !important;
   background: var(--q-strip-bg) !important;
@@ -215,6 +279,8 @@ html.y2k-dsh-skin [data-sidebar-collapsed="true"] #y2k-dsh-widget {
   gap: 9px !important;
   flex-shrink: 0 !important;
   font-family: var(--y2k-font) !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
 }
 #y2k-dsh-profile .y2k-av-wrap {
   position: relative;
@@ -283,13 +349,12 @@ html.y2k-dsh-skin [data-sidebar-collapsed="true"] #y2k-dsh-widget {
   margin-top: 1px;
 }
 
-/* 3. 新会话按钮 & 侧栏全局导航项 */
-html.y2k-dsh-skin [class*="_newSessionRow"] {
-  margin-top: 2px !important;
-  margin-bottom: 4px !important;
+/* 3. 新会话按钮 & 侧栏全局导航项（与资料卡/分组条 0px 齐平） */
+html.y2k-dsh-skin [class*="_sidebarCol"] [class*="_root"]:not([class*="_collapsed"]) [class*="_newSessionRow"] {
+  margin: 2px 0 6px 0 !important;
 }
-html.y2k-dsh-skin [class*="_newSessionRow"] button,
-html.y2k-dsh-skin button[class*="_newSession"] {
+html.y2k-dsh-skin [class*="_sidebarCol"] [class*="_root"]:not([class*="_collapsed"]) [class*="_newSessionRow"] button,
+html.y2k-dsh-skin [class*="_sidebarCol"] [class*="_root"]:not([class*="_collapsed"]) button[class*="_newSession"] {
   background: var(--q-btn-bg) !important;
   border: 1px solid var(--q-btn-border) !important;
   border-radius: var(--q-radius) !important;
@@ -297,8 +362,8 @@ html.y2k-dsh-skin button[class*="_newSession"] {
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, .32), 0 1px 2px rgba(0, 0, 0, .12) !important;
   font-weight: 600 !important;
 }
-html.y2k-dsh-skin [class*="_newSessionRow"] button:hover,
-html.y2k-dsh-skin button[class*="_newSession"]:hover {
+html.y2k-dsh-skin [class*="_sidebarCol"] [class*="_root"]:not([class*="_collapsed"]) [class*="_newSessionRow"] button:hover,
+html.y2k-dsh-skin [class*="_sidebarCol"] [class*="_root"]:not([class*="_collapsed"]) button[class*="_newSession"]:hover {
   background: var(--q-row-hover-bg) !important;
   border-color: var(--q-row-hover-border) !important;
 }
@@ -356,10 +421,12 @@ html.y2k-dsh-skin [role="treeitem"][class*="projectRow"] svg {
 html.y2k-dsh-skin [role="treeitem"][data-y2k-prefix]::before {
   content: attr(data-y2k-prefix);
   color: var(--q-group-fg);
-  font-size: 11px;
+  font-size: 12px;
+  line-height: 1;
   font-weight: 700;
-  margin-right: 3px;
+  margin-right: 4px;
   flex-shrink: 0;
+  opacity: 1;
 }
 
 /* 会话行 = QQ 好友列表项（挂 18×18 经典 QQ2008 头像） */
@@ -404,9 +471,9 @@ html.y2k-dsh-skin [role="treeitem"][class*="sessionRow"][aria-selected="true"] *
   background: var(--q-paper) !important;
 }
 
-/* 侧栏底部 QQ农场 / QQ宠物 挂件 */
+/* 侧栏底部 QQ农场 / QQ宠物 挂件（与资料卡/分组条 0px 齐平） */
 #y2k-dsh-widget {
-  margin: 4px 10px 6px !important;
+  margin: 4px 0 6px 0 !important;
   padding: 7px 9px !important;
   border-radius: var(--q-radius) !important;
   background: var(--q-strip-bg) !important;
@@ -418,6 +485,8 @@ html.y2k-dsh-skin [role="treeitem"][class*="sessionRow"][aria-selected="true"] *
   align-items: center !important;
   gap: 8px !important;
   flex-shrink: 0 !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
 }
 #y2k-dsh-widget img {
   width: 28px;
@@ -506,6 +575,20 @@ html.y2k-dsh-skin header[class*="_header"]:not([class*="headerBlank"]) {
   padding: 0 !important;
   box-sizing: border-box !important;
 }
+html.y2k-dsh-skin header[class*="_header"]:not([class*="headerBlank"]) [class*="_headerLeading"] {
+  background: var(--q-title-bg) !important;
+  border-bottom: 2px solid var(--q-title-border) !important;
+  box-shadow: var(--q-title-hi) !important;
+  color: var(--q-title-fg) !important;
+  box-sizing: border-box !important;
+  min-height: 42px !important;
+  height: 42px !important;
+  padding: 0 6px !important;
+  margin: 0 !important;
+}
+html.y2k-dsh-skin header[class*="_header"]:not([class*="headerBlank"]) [class*="_headerLeading"]:empty {
+  padding: 0 !important;
+}
 html.y2k-dsh-skin header[class*="_header"]:not([class*="headerBlank"]) [class*="_titleRow"] {
   background: var(--q-title-bg) !important;
   border-bottom: 2px solid var(--q-title-border) !important;
@@ -521,6 +604,14 @@ html.y2k-dsh-skin header[class*="_header"]:not([class*="headerBlank"]) [class*="
 html.y2k-dsh-skin header[class*="_header"]:not([class*="headerBlank"]) [data-conversation-header-corner] {
   margin-right: 0 !important;
   right: 12px !important;
+}
+/* 右侧边栏（文件 / 终端 / 预览）统一复古边框与底色 */
+html.y2k-dsh-skin [data-rightbar-col] {
+  background: var(--q-side-bg) !important;
+  border-left: 1px solid var(--q-side-border) !important;
+}
+html.y2k-dsh-skin [data-rightbar-col][data-rightbar-collapsed="true"] {
+  border-left: none !important;
 }
 html.y2k-dsh-skin header[class*="_header"]:not([class*="headerBlank"]) [class*="_titleRow"] *,
 html.y2k-dsh-skin header[class*="_header"]:not([class*="headerBlank"]) [class*="_titleRow"] svg {
@@ -680,11 +771,31 @@ html.y2k-dsh-skin [data-composer-card="true"] button[class*="_primary"] {
   color: var(--q-btn-primary-fg) !important;
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, .36) !important;
 }
-html.y2k-dsh-skin [data-composer-card="true"] button[class*="_primary"] svg {
+html.y2k-dsh-skin [data-composer-card="true"] button[class*="_primary"]:disabled {
+  background: var(--q-btn-bg) !important;
+  border-color: var(--q-btn-border) !important;
+  color: var(--q-muted) !important;
+  opacity: .72 !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .22) !important;
+}
+html.y2k-dsh-skin [data-composer-card="true"] button[class*="_primary"]:not(:disabled) svg {
   color: var(--q-btn-primary-fg) !important;
 }
+html.y2k-dsh-skin [data-composer-card="true"] button[class*="_primary"]:disabled svg {
+  color: var(--q-muted) !important;
+}
 
-/* 8. 聊天消息泡泡、代码块与滚动条 */
+/* 8. 聊天消息泡泡、弹出菜单/弹窗、代码块与滚动条（禁止现代毛玻璃，一律硬朗复古边框） */
+html.y2k-dsh-skin [role="menu"],
+html.y2k-dsh-skin [role="listbox"],
+html.y2k-dsh-skin [role="dialog"] {
+  background: var(--q-menu-bg) !important;
+  border: 1px solid var(--q-menu-border) !important;
+  border-radius: var(--q-radius) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  box-shadow: 0 6px 22px rgba(0, 0, 0, .28) !important;
+}
 html.y2k-dsh-skin [data-message-bubble] {
   background: var(--q-strip-bg) !important;
   border: 1px solid var(--q-strip-border) !important;
@@ -1146,14 +1257,20 @@ DSH_CLIENT_TEMPLATE = r"""window.__ModuleLoader__.load({
       if (!tree) return;
       const groups = tree.querySelectorAll('[role="treeitem"][data-row-key^="workspace:"], [role="treeitem"][data-row-key="ungrouped"]');
       groups.forEach((g) => {
-        if (g.getAttribute("data-y2k-prefix") !== theme.groupPrefix) {
-          g.setAttribute("data-y2k-prefix", theme.groupPrefix || "▾ ");
+        let pfx = theme.groupPrefix || "▾ ";
+        if (pfx.trim() === "▾") {
+          pfx = g.getAttribute("aria-expanded") === "false" ? "▸ " : "▾ ";
+        }
+        if (g.getAttribute("data-y2k-prefix") !== pfx) {
+          g.setAttribute("data-y2k-prefix", pfx);
         }
       });
       const rows = tree.querySelectorAll('[role="treeitem"][data-row-key^="session:"]');
       const pool = theme.rowAvatars && theme.rowAvatars.length ? theme.rowAvatars : [theme.avatar];
+      // 从 pool[1] 开始轮换，避免第一个会话头像与上方个人资料卡头像（pool[0]）重复
+      const offset = pool.length > 1 ? 1 : 0;
       rows.forEach((row, idx) => {
-        const src = pool[idx % pool.length];
+        const src = pool[(idx + offset) % pool.length];
         if (!src) return;
         let av = row.querySelector(":scope > .y2k-dsh-row-av");
         if (!av) {
@@ -1207,27 +1324,29 @@ DSH_CLIENT_TEMPLATE = r"""window.__ModuleLoader__.load({
     function positionSwitcher(sw) {
       if (!sw) return;
       const vw = window.innerWidth || 1440;
-      let rightPx = 52;
       const header = document.querySelector('header[class*="_header"]');
+      const hdrRect = header ? header.getBoundingClientRect() : null;
+      const rightEdge = hdrRect && hdrRect.width > 0 ? hdrRect.right : vw;
+      let rightPx = Math.round(vw - rightEdge) + 52;
       if (header) {
         const isBlank = /headerBlank/.test(String(header.className || ""));
         if (isBlank) {
-          const corner = document.querySelector("[data-conversation-header-corner]");
+          const corner = header.querySelector("[data-conversation-header-corner]");
           if (corner) {
             const r = corner.getBoundingClientRect();
-            if (r.width > 0) rightPx = Math.max(48, Math.round(vw - r.left) + 10);
+            if (r.width > 0) rightPx = Math.max(Math.round(vw - rightEdge) + 46, Math.round(vw - r.left) + 10);
           }
         } else {
-          // Chat view: stay cleanly left of header utilities/actions and corner button
-          let leftmostRightControl = vw - 52;
+          // Chat view: stay cleanly left of header utilities/actions and corner button inside header
+          let leftmostRightControl = rightEdge - 48;
           const candidates = header.querySelectorAll('[data-conversation-header-corner], [class*="_headerActions"], [class*="_headerUtilities"]');
           candidates.forEach((el) => {
             const r = el.getBoundingClientRect();
-            if (r.width > 0 && r.top < 44 && r.left > vw * 0.5) {
+            if (r.width > 0 && r.top < 46 && r.left > (hdrRect ? hdrRect.left : 0) + (hdrRect ? hdrRect.width * 0.45 : vw * 0.5)) {
               if (r.left < leftmostRightControl) leftmostRightControl = r.left;
             }
           });
-          rightPx = Math.max(52, Math.round(vw - leftmostRightControl) + 12);
+          rightPx = Math.max(Math.round(vw - rightEdge) + 48, Math.round(vw - leftmostRightControl) + 12);
         }
       }
       sw.style.right = rightPx + "px";
